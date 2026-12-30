@@ -24,6 +24,7 @@ Os cargos e, em seguida, cada competência com o projeto em que foi aplicada.
 | API em Python | FastAPI com validação em Pydantic, filtros, paginação e testes automatizados, sobre um pipeline de dados | [Projetos públicos](sites/projetos-publicos.md#etl-de-vendas) |
 | Privacidade (LGPD) | Consentimento registrado no cadastro do paciente, com data; sem ele, o cadastro não é concluído | [SorrIA](sorria/README.md) |
 | Automação de processos | 79 rotinas de leads, reuniões, relatórios e alertas | [Automações](agentes-ia/automacoes.md) |
+| Chamados, telefonia e acesso | Jira, TW VoIP e Control iD, da instalação e configuração ao suporte | [Infraestrutura](infraestrutura/README.md#chamados-telefonia-e-controle-de-acesso) |
 | Full stack | React, TypeScript, Tailwind CSS, Supabase, Edge Functions e PostgreSQL | [Arquitetura do CRM](crm-imobiliario/arquitetura.md) |
 
 ## Certificações

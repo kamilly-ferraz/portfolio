@@ -20,7 +20,7 @@ Planejei, criei e implementei o centro de operações de rede (NOC) e o de segur
 | Rede | Disponibilidade e tempo de resposta de switches, pontos de acesso e roteador |
 | Servidores | Memória, processador, disco e tráfego de rede |
 | Sites | Código de resposta, falha por etapa e tempo de resposta |
-| Controle de acesso | Disponibilidade e tempo de resposta dos equipamentos das portas |
+| Controle de acesso | Disponibilidade e tempo de resposta dos equipamentos da Control iD |
 | Armazenamento | Disponibilidade e latência do servidor de arquivos |
 
 ## As telas
@@ -34,6 +34,8 @@ Cada bloco é um equipamento. O vermelho na imagem do topo é um ponto de acesso
 <img src="../assets/telas/noc-servidor.png" alt="Painel do Grafana com memória, processador, rede e disco de um servidor">
 
 ### Controle de acesso
+
+Cada bloco é um equipamento da Control iD.
 
 <img src="../assets/telas/noc-acesso.png" alt="Painel do Grafana com disponibilidade e tempo de resposta de cinco equipamentos de controle de acesso">
 
@@ -55,6 +57,16 @@ flowchart LR
 | Grafana | Painéis para acompanhamento contínuo |
 | Wazuh | Análise de logs e eventos de segurança |
 | Docker | Contêineres em que rodavam o Zabbix e o Grafana |
+
+## Chamados, telefonia e controle de acesso
+
+| Ferramenta | O que eu fazia |
+|---|---|
+| Jira | Atendimento de chamados, organização das tarefas da equipe e configuração do sistema |
+| TW VoIP | Instalação de ramais, configuração da central e suporte |
+| Control iD | Instalação dos equipamentos, cadastro de pessoas e integração com outro sistema |
+
+Os equipamentos da Control iD também entraram no monitoramento, no painel de [controle de acesso](#controle-de-acesso).
 
 ## O que levei para os agentes de IA
 
