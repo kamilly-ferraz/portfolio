@@ -8,30 +8,16 @@ Aqui estão os sistemas que desenvolvi: um CRM com IA usado por uma imobiliária
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/diagramas/impacto-celular.svg">
-<img src="assets/diagramas/impacto.svg" width="100%" alt="R$ 20 mil por ano é o que custaria pagar uma pessoa só para digitar o que a IA escreve. Em 52 dias foram 131 horas, ou 16 dias de trabalho, ou R$ 2.895 em salário. Estimativa pelo salário médio de pré-vendas; o uso da IA é pago à parte. A IA responde em 35 segundos, na mediana. 8.158 mensagens escritas pela IA. 35% das mensagens chegaram fora do horário comercial. 308 de 782 contatos voltaram a escrever após um follow-up.">
+<img src="assets/diagramas/impacto.svg" width="100%" alt="35 segundos é o tempo típico para a IA responder um cliente. 94% das respostas saíram em até 1 minuto. 906 de 944 respostas fora do horário comercial foram da IA. 308 de 782 contatos voltaram a escrever até 3 dias após um follow-up.">
 </picture>
-
-**Como cheguei a R$ 20 mil por ano**
-
-| Passo | Valor | De onde vem |
-|---|---|---|
-| Texto escrito pela IA | 2.049.282 caracteres | CRM, contando cada texto repetido uma vez só |
-| Tempo para digitar | 131 horas | [52 palavras por minuto](https://www.cam.ac.uk/research/news/what-makes-a-faster-typist), média de um estudo com 168 mil pessoas, com 5 caracteres por palavra |
-| Em dias de trabalho | 16 dias | 131 horas divididas por 8 horas por dia |
-| Salário por hora | R$ 22,04 | [Salário médio de pré-vendas](https://www.salario.com.br/profissao/sdr-cbo-354135/), de R$ 4.738,85 por 43 horas semanais, sem encargos |
-| Salário em 52 dias | R$ 2.895 | 131 horas vezes R$ 22,04 |
-| No ritmo de um ano | R$ 20 mil | Projeção do período medido |
-
-*O valor é o salário que se pagaria a uma pessoa para digitar os mesmos textos. É uma estimativa, e não um número da contabilidade. O uso da IA é pago à parte e não foi descontado. Também não soma o tempo de ler a conversa, procurar informação e consultar a agenda.*
-
-**O que foi medido no CRM**
 
 | Medida | Resultado | Como foi medida |
 |---|---|---|
-| Tempo de resposta | 35 segundos | Mediana entre a mensagem do cliente e a resposta da IA, em 2.584 respostas dadas em até um dia |
+| Tempo de resposta da IA | 35 segundos | Mediana entre a mensagem do cliente e a resposta da IA, em 2.584 respostas dadas em até um dia |
 | Respostas em até 1 minuto | 94% | 2.438 das 2.584 respostas |
 | Mensagens escritas pela IA | 8.158 | Enviadas em 1.831 conversas, com os follow-ups incluídos |
-| Fora do horário comercial | 35% | 1.292 das 3.725 mensagens recebidas, antes das 9h, depois das 18h ou no fim de semana |
+| Mensagens recebidas fora do horário comercial | 35% | 1.292 das 3.725 mensagens recebidas, antes das 9h, depois das 18h ou no fim de semana |
+| Respostas da IA fora do horário comercial | 906 de 944 | Respostas enviadas a clientes no mesmo intervalo de horário |
 | Retorno após follow-up | 308 de 782 contatos | Contatos que escreveram até 3 dias depois de um follow-up |
 
 *Dados do CRM, de 9 de novembro a 30 de dezembro de 2026, somando os agentes de WhatsApp de duas empresas. Os contatos marcados como teste ficaram de fora. O retorno após o follow-up mostra o que aconteceu em seguida, sem comparação com um grupo que não recebeu a mensagem.*
