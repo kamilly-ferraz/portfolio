@@ -8,7 +8,7 @@ Aqui estão os sistemas que desenvolvi: um CRM com IA usado por uma imobiliária
 
 <picture>
 <source media="(max-width: 600px)" srcset="assets/diagramas/impacto-celular.svg">
-<img src="assets/diagramas/impacto.svg" width="100%" alt="R$ 20 mil por ano é quanto vale o tempo de escrita que a IA assume pela equipe. Estimativa: 131 horas de digitação em 52 dias, antes do custo da IA. A IA responde em 35 segundos, na mediana. 8.158 mensagens escritas pela IA. 35% das mensagens chegaram fora do horário comercial. 308 de 782 contatos voltaram a escrever após um follow-up.">
+<img src="assets/diagramas/impacto.svg" width="100%" alt="R$ 20 mil por ano é o que custaria pagar uma pessoa só para digitar o que a IA escreve. Em 52 dias foram 131 horas, ou 16 dias de trabalho, ou R$ 2.895 em salário. Estimativa pelo salário médio de pré-vendas; o uso da IA é pago à parte. A IA responde em 35 segundos, na mediana. 8.158 mensagens escritas pela IA. 35% das mensagens chegaram fora do horário comercial. 308 de 782 contatos voltaram a escrever após um follow-up.">
 </picture>
 
 **Como cheguei a R$ 20 mil por ano**
@@ -17,11 +17,12 @@ Aqui estão os sistemas que desenvolvi: um CRM com IA usado por uma imobiliária
 |---|---|---|
 | Texto escrito pela IA | 2.049.282 caracteres | CRM, contando cada texto repetido uma vez só |
 | Tempo para digitar | 131 horas | [52 palavras por minuto](https://www.cam.ac.uk/research/news/what-makes-a-faster-typist), média de um estudo com 168 mil pessoas, com 5 caracteres por palavra |
-| Custo da hora | R$ 22,04 | [Salário médio de pré-vendas](https://www.salario.com.br/profissao/sdr-cbo-354135/), de R$ 4.738,85 por 43 horas semanais, sem encargos |
-| Valor em 52 dias | R$ 2.895 | 131 horas vezes R$ 22,04 |
+| Em dias de trabalho | 16 dias | 131 horas divididas por 8 horas por dia |
+| Salário por hora | R$ 22,04 | [Salário médio de pré-vendas](https://www.salario.com.br/profissao/sdr-cbo-354135/), de R$ 4.738,85 por 43 horas semanais, sem encargos |
+| Salário em 52 dias | R$ 2.895 | 131 horas vezes R$ 22,04 |
 | No ritmo de um ano | R$ 20 mil | Projeção do período medido |
 
-*É uma estimativa do tempo de escrita, e não um valor retirado da contabilidade. Não desconta o custo da IA. Também não soma o tempo de ler a conversa, procurar informação e consultar a agenda.*
+*O valor é o salário que se pagaria a uma pessoa para digitar os mesmos textos. É uma estimativa, e não um número da contabilidade. O uso da IA é pago à parte e não foi descontado. Também não soma o tempo de ler a conversa, procurar informação e consultar a agenda.*
 
 **O que foi medido no CRM**
 
