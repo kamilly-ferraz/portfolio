@@ -11,6 +11,11 @@ Esta página reúne os mecanismos que se repetem nos agentes e automações: o q
 
 ## Capacidades
 
+<picture>
+<source media="(max-width: 600px)" srcset="../assets/diagramas/falhas-celular.svg">
+<img src="../assets/diagramas/falhas.svg" width="100%" alt="Mensagem repetida é descartada; resposta antiga é descartada quando chega mensagem nova; a pausa é conferida antes e depois de gerar; serviço instável tem nova tentativa e alerta; rotina parada é percebida por uma sentinela">
+</picture>
+
 ### Monitoramento
 
 Quatro workflows ativos formam o monitor global.

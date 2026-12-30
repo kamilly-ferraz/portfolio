@@ -4,6 +4,23 @@ Aqui estão os sistemas que desenvolvi: um CRM com IA usado por uma imobiliária
 
 **[CRM](crm-imobiliario/README.md)** · **[Operação da agência](operacao-da-agencia/README.md)** · **[Economia do Dia](economia-do-dia/README.md)** · **[SorrIA](sorria/README.md)** · **[Sites](sites/README.md)** · **[Agentes de IA](agentes-ia/README.md)** · **[Automações](agentes-ia/automacoes.md)** · **[Experiência](experiencia.md)** · **[Minha participação](participacao.md)**
 
+## Impacto real
+
+<picture>
+<source media="(max-width: 600px)" srcset="assets/diagramas/impacto-celular.svg">
+<img src="assets/diagramas/impacto.svg" width="100%" alt="A IA responde um cliente em 35 segundos, na mediana, e 94% das respostas saíram em até 1 minuto. 8.158 mensagens escritas pela IA em 1.831 conversas. 35% das mensagens recebidas chegaram fora do horário comercial. 308 de 782 contatos voltaram a escrever até 3 dias após um follow-up.">
+</picture>
+
+| Medida | Resultado | Como foi medida |
+|---|---|---|
+| Tempo de resposta | 35 segundos | Mediana entre a mensagem do cliente e a resposta da IA, em 2.584 respostas dadas em até um dia |
+| Respostas em até 1 minuto | 94% | 2.438 das 2.584 respostas |
+| Mensagens escritas pela IA | 8.158 | Enviadas em 1.831 conversas, com os follow-ups incluídos |
+| Fora do horário comercial | 35% | 1.292 das 3.725 mensagens recebidas, antes das 9h, depois das 18h ou no fim de semana |
+| Retorno após follow-up | 308 de 782 contatos | Contatos que escreveram até 3 dias depois de um follow-up |
+
+*Dados do CRM, de 9 de novembro a 30 de dezembro de 2026, somando os agentes de WhatsApp de duas empresas. Os contatos marcados como teste ficaram de fora. O retorno após o follow-up mostra o que aconteceu em seguida, sem comparação com um grupo que não recebeu a mensagem.*
+
 <br>
 
 <a href="crm-imobiliario/README.md"><img src="assets/vitrines/crm.png" alt="CRM Inteligente: do primeiro contato ao contrato, com telas do funil e das conversas"></a>

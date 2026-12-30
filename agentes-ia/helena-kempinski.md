@@ -64,6 +64,11 @@ flowchart TD
 
 ## RAG: a base de conhecimento
 
+<picture>
+<source media="(max-width: 600px)" srcset="../assets/diagramas/rag-celular.svg">
+<img src="../assets/diagramas/rag.svg" width="100%" alt="Três fontes viram 207 trechos em uma base vetorial, consultada a cada pergunta">
+</picture>
+
 Antes de responder sobre o empreendimento, a Helena procura no material dele os trechos mais próximos da pergunta.
 
 | Etapa | Como funciona |

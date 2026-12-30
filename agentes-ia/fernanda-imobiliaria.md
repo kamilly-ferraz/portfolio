@@ -51,6 +51,11 @@ A Fernanda atende clientes da Patrimóvel pelo WhatsApp. Ela entende o que a pes
 
 ## Arquitetura
 
+<picture>
+<source media="(max-width: 600px)" srcset="../assets/diagramas/arquitetura-celular.svg">
+<img src="../assets/diagramas/arquitetura.svg" width="100%" alt="Entrada, contexto, modelo com ferramentas, conferência, ação, vigilância e atendimento humano">
+</picture>
+
 ```mermaid
 flowchart TD
     A["Mensagem do cliente"] --> B["Descarta reentrega e transcreve áudio"]
